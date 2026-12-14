@@ -3,3 +3,4 @@ gunicorn
 aiohttp
 requests
 pycryptodome
+google-play-scraper
