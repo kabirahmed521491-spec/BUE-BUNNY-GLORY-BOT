@@ -4,3 +4,4 @@ aiohttp
 requests
 pycryptodome
 google-play-scraper
+httpx
