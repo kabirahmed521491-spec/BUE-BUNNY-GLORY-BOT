@@ -2925,7 +2925,7 @@ async def play_game(server_ip_port, thunder, sharma, udp_key, match_code,
         except Exception: pass
 
 async def start_startup_safe(fn):
-    try: await fn()
+    try:
     except Exception: pass
 
 # =========================== CLAN JOIN (dedup) ===========================
@@ -2934,7 +2934,7 @@ def _get_region_from_jwt(jwt_token):
         p = jwt_token.split('.')[1]
         p += '=' * (-len(p) % 4)
         d = json.loads(base64.urlsafe_b64decode(p))
-        return (d.get('lock_region') or d.get('noti_region') or 'ID').upper()
+        return "BD"
     except Exception:
         return "ID"
 
